@@ -1,0 +1,1204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduSphere | Educational Excellence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #2547a8;
+    --dark: #14213d;
+    --accent: #f5a623;
+    --light: #f5f7fc;
+    --text: #596579;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section-title h2 {
+    font: 700 38px 'Playfair Display', serif;
+    margin: 10px 0;
+}
+
+.section-title p {
+    color: var(--text);
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 18px rgba(0,0,0,.06);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.nav-btn, .btn {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 12px 23px;
+    border-radius: 7px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.nav-btn:hover, .btn:hover {
+    background: #17347f;
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 27px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--dark);
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(115deg, #edf2ff 0%, #f8f9ff 65%, #fff4df 100%);
+    padding: 75px 0;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-label {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 30px;
+    background: #dfe7ff;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font: 800 clamp(38px, 5vw, 58px)/1.15 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero p {
+    color: var(--text);
+    font-size: 16px;
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 410px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 20px 45px rgba(20,33,61,.15);
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 20px;
+    left: -20px;
+    background: white;
+    padding: 16px 22px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.1);
+    font-weight: 700;
+}
+
+.hero-note span {
+    color: var(--primary);
+}
+
+/* STATISTICS */
+
+.stats {
+    background: var(--primary);
+    color: white;
+    padding: 28px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.stat h2 {
+    font-size: 30px;
+}
+
+.stat p {
+    font-size: 13px;
+    opacity: .85;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-content h2 {
+    font: 700 36px 'Playfair Display', serif;
+    margin: 12px 0 18px;
+}
+
+.about-content p {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.features {
+    list-style: none;
+    margin: 22px 0;
+}
+
+.features li {
+    margin: 12px 0;
+    font-weight: 600;
+}
+
+.features li::before {
+    content: "✓";
+    color: #16a36a;
+    font-weight: 800;
+    margin-right: 12px;
+}
+
+/* COURSES */
+
+.courses {
+    background: var(--light);
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.course-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(20,33,61,.06);
+    transition: .3s;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(20,33,61,.12);
+}
+
+.course-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.course-info {
+    padding: 22px;
+}
+
+.course-tag {
+    color: var(--primary);
+    background: #eaf0ff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.course-info h3 {
+    font-size: 19px;
+    margin: 14px 0 8px;
+}
+
+.course-info p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.course-link {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* WHY CHOOSE US */
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    padding: 30px 24px;
+    background: var(--light);
+    border-radius: 13px;
+    text-align: center;
+    transition: .3s;
+}
+
+.why-card:hover {
+    background: #eaf0ff;
+    transform: translateY(-5px);
+}
+
+.why-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.why-card h3 {
+    margin-bottom: 10px;
+}
+
+.why-card p {
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* FACULTY */
+
+.faculty {
+    background: var(--light);
+}
+
+.faculty-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.teacher-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(0,0,0,.05);
+}
+
+.teacher-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.teacher-card h3 {
+    margin-top: 17px;
+}
+
+.teacher-card p {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* TESTIMONIALS */
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.testimonial {
+    border: 1px solid #e9edf5;
+    padding: 27px;
+    border-radius: 13px;
+    background: white;
+}
+
+.stars {
+    color: #f5a623;
+    letter-spacing: 3px;
+    margin-bottom: 13px;
+}
+
+.testimonial p {
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.testimonial h4 {
+    font-size: 15px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-info {
+    background: var(--dark);
+    color: white;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.contact-info h3 {
+    font: 700 25px 'Playfair Display', serif;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 18px 0;
+    color: #d5dcec;
+    font-size: 14px;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,.05);
+}
+
+.contact-form h3 {
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #dce1eb;
+    border-radius: 7px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--primary);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.contact-form .btn {
+    width: 100%;
+}
+
+#formMessage {
+    margin-top: 15px;
+    color: #138452;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #101a30;
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 30px;
+}
+
+footer h3, footer h4 {
+    margin-bottom: 15px;
+}
+
+footer p, footer a {
+    color: #bdc7da;
+    font-size: 14px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.copyright {
+    border-top: 1px solid #34415b;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    color: #bdc7da;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px;
+        gap: 20px;
+        box-shadow: 0 10px 15px rgba(0,0,0,.08);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero-content, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        margin: 15px;
+    }
+
+    .course-grid, .faculty-grid, .testimonial-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    section {
+        padding: 60px 0;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .course-grid, .faculty-grid,
+    .testimonial-grid, .why-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+        font-size: 30px;
+    }
+
+    .hero-note {
+        left: -8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<header>
+    <div class="container navbar">
+        <a href="#home" class="logo">Edu<span>Sphere.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#faculty">Faculty</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#contact" class="nav-btn">Join Us</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <div class="container hero-content">
+
+        <div>
+            <span class="hero-label">✦ Your Future Starts Here</span>
+
+            <h1>Learn Today.<br>
+                <span>Lead Tomorrow.</span>
+            </h1>
+
+            <p>
+                Welcome to EduSphere, where quality education meets
+                innovative learning. Discover your potential with
+                expert guidance, structured courses and personalized support.
+            </p>
+
+            <a href="#courses" class="btn">Explore Courses →</a>
+            <a href="#contact" class="btn"
+            style="background:transparent;color:#2547a8;
+            border:1px solid #2547a8;margin-left:10px;">
+                Enquire Now
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="Study.png" alt="Students studying together">
+
+    <div class="hero-note">
+        <span>✦</span> Building Bright Futures
+    </div>
+
+</section>
+
+<!-- STATISTICS -->
+
+<div class="stats">
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <h2>11000+</h2>
+            <p>Students Enrolled</p>
+        </div>
+
+        <div class="stat">
+            <h2>100+</h2>
+            <p>Expert Teachers</p>
+        </div>
+
+        <div class="stat">
+            <h2>50+</h2>
+            <p>Courses Available</p>
+        </div>
+
+        <div class="stat">
+            <h2>95.0%</h2>
+            <p>Student Satisfaction</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+    <div class="container about-grid">
+
+        <div class="about-image">
+            <img
+            src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=85"
+            alt="Teacher teaching students">
+        </div>
+
+        <div class="about-content">
+            <span style="color:#2547a8;font-weight:800;">
+                ABOUT EDUSPHERE
+            </span>
+
+            <h2>Education That Inspires Excellence</h2>
+
+            <p>
+                EduSphere is a modern educational coaching platform
+                dedicated to helping students achieve academic success.
+                We believe that every student has the potential to excel.
+            </p>
+
+            <p>
+                Our teaching approach combines experienced faculty,
+                interactive learning and regular assessments to make
+                education meaningful and effective.
+            </p>
+
+            <ul class="features">
+                <li>Experienced and qualified faculty</li>
+                <li>Personalized learning approach</li>
+                <li>Regular tests and performance analysis</li>
+                <li>Supportive learning environment</li>
+            </ul>
+
+            <a href="#contact" class="btn">Know More</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- COURSES SECTION -->
+
+<section class="courses" id="courses">
+    <div class="container">
+
+        <div class="section-title">
+            <span>OUR PROGRAMS</span>
+            <h2>Explore Our Popular Courses</h2>
+            <p>Choose the right learning path for your bright future.</p>
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                alt="Computer programming">
+                <div class="course-info">
+                    <span class="course-tag">TECHNOLOGY</span>
+                    <h3>Computer Science</h3>
+                    <p>Learn programming, computer fundamentals,
+                    web development and problem-solving skills.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=800&q=80"
+                alt="Mathematics">
+                <div class="course-info">
+                    <span class="course-tag">ACADEMICS</span>
+                    <h3>Mathematics</h3>
+                    <p>Build strong mathematical concepts through
+                    practice, logic and easy explanations.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+                alt="Science laboratory">
+                <div class="course-info">
+                    <span class="course-tag">SCIENCE</span>
+                    <h3>Physics & Chemistry</h3>
+                    <p>Understand scientific concepts with
+                    practical examples and detailed explanations.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80"
+                alt="English books and writing">
+                <div class="course-info">
+                    <span class="course-tag">LANGUAGE</span>
+                    <h3>English Communication</h3>
+                    <p>Improve grammar, vocabulary, speaking
+                    confidence and communication skills.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+                alt="School classroom">
+                <div class="course-info">
+                    <span class="course-tag">SCHOOL EDUCATION</span>
+                    <h3>School Coaching</h3>
+                    <p>Complete academic support for school students
+                    with structured study plans.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                alt="Competitive exam preparation">
+                <div class="course-info">
+                    <span class="course-tag">CAREER PREPARATION</span>
+                    <h3>Competitive Exam Prep</h3>
+                    <p>Prepare with mock tests, practice sessions
+                    and focused learning strategies.</p>
+                    <a href="#contact" class="course-link">Enquire Now →</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section id="why-us">
+    <div class="container">
+
+        <div class="section-title">
+            <span>WHY EDUSPHERE?</span>
+            <h2>What Makes Us Different</h2>
+            <p>We focus on more than just completing the syllabus.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+                <div class="why-icon">👨‍🏫</div>
+                <h3>Expert Mentors</h3>
+                <p>Learn from dedicated educators who make
+                complex topics easier to understand.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">📚</div>
+                <h3>Quality Study Material</h3>
+                <p>Get organized notes, assignments and
+                learning resources for every subject.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">📊</div>
+                <h3>Regular Assessments</h3>
+                <p>Track your progress through tests and
+                constructive feedback.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🎯</div>
+                <h3>Personal Attention</h3>
+                <p>Get guidance according to your individual
+                learning needs and goals.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">💻</div>
+                <h3>Modern Learning</h3>
+                <p>Experience an engaging learning environment
+                supported by technology.</p>
+            </div>
+
+            <div class="why-card">
+                <div class="why-icon">🌟</div>
+                <h3>Student Success</h3>
+                <p>Develop confidence, knowledge and
+                skills for a successful future.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FACULTY SECTION -->
+
+<section class="faculty" id="faculty">
+    <div class="container">
+
+        <div class="section-title">
+            <span>MEET OUR TEAM</span>
+            <h2>Learn From Expert Educators</h2>
+            <p>Guidance and support from dedicated mentors.</p>
+        </div>
+
+        <div class="faculty-grid">
+
+            <div class="teacher-card">
+                <img
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80"
+                alt="Computer science teacher">
+                <h3>Rahul Sharma</h3>
+                <p>Computer Science Mentor</p>
+            </div>
+
+            <div class="teacher-card">
+                <img
+                src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=700&q=80"
+                alt="Mathematics teacher">
+                <h3>Priya Verma</h3>
+                <p>Mathematics Educator</p>
+            </div>
+
+            <div class="teacher-card">
+                <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80"
+                alt="Science teacher">
+                <h3>Amit Gupta</h3>
+                <p>Science Faculty</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIAL SECTION -->
+
+<section id="testimonials">
+    <div class="container">
+
+        <div class="section-title">
+            <span>STUDENT EXPERIENCES</span>
+            <h2>What Our Students Say</h2>
+            <p>Learning experiences that inspire us every day.</p>
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "The teaching methods are easy to understand.
+                    Regular practice has helped me improve my concepts
+                    and confidence."
+                </p>
+                <h4>— Ananya Singh</h4>
+                <small>School Student</small>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "The faculty is supportive and always ready
+                    to clear doubts. The learning environment is
+                    very motivating."
+                </p>
+                <h4>— Arjun Mehta</h4>
+                <small>Computer Science Student</small>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "I appreciate the structured study material
+                    and regular assessments. They help me stay
+                    focused on my goals."
+                </p>
+                <h4>— Riya Sharma</h4>
+                <small>Competitive Exam Aspirant</small>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+    <div class="container">
+
+        <div class="section-title">
+            <span>GET IN TOUCH</span>
+            <h2>Start Your Learning Journey</h2>
+            <p>Have questions? Send us an enquiry today.</p>
+        </div>
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+                <h3>Let's Connect!</h3>
+
+                <p>📍 Address: A 2 Z Road, Ghaziabad</p>
+                <p>📞 Phone: +91 98765 43210</p>
+                <p>✉️ Email: info@edusphere.com</p>
+                <p>🕒 Working Hours: Monday – Saturday</p>
+
+                <p>
+                    We would love to help you choose the right
+                    course and take the next step towards success.
+                </p>
+            </div>
+
+            <form class="contact-form" id="enquiryForm">
+
+                <h3>Admission Enquiry Form</h3>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                    placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                    placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                    placeholder="Enter your phone number"
+                    pattern="[0-9+\-\s]{10,15}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" required>
+                        <option value="">Choose a course</option>
+                        <option>Computer Science</option>
+                        <option>Mathematics</option>
+                        <option>Physics & Chemistry</option>
+                        <option>English Communication</option>
+                        <option>School Coaching</option>
+                        <option>Competitive Exam Prep</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message"
+                    placeholder="Write your message here..."></textarea>
+                </div>
+
+                <button type="submit" class="btn">
+                    Submit Enquiry →
+                </button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3 style="font-size:25px;color:white;">
+                    Edu<span style="color:#f5a623;">Sphere.</span>
+                </h3>
+                <p>
+                    Empowering students with knowledge, skills
+                    and confidence to achieve their dreams.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#courses">Our Courses</a>
+                    <a href="#faculty">Our Faculty</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Our Courses</h4>
+                <div class="footer-links">
+                    <a href="#courses">Computer Science</a>
+                    <a href="#courses">Mathematics</a>
+                    <a href="#courses">Science</a>
+                    <a href="#courses">English</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> EduSphere Coaching Institute.
+            All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Mobile navigation menu
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+// Close menu after clicking a link
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+// Admission enquiry form
+document.getElementById("enquiryForm").addEventListener("submit",
+function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const message = document.getElementById("formMessage");
+
+    if (!name) {
+        message.style.color = "red";
+        message.textContent = "Please enter your name.";
+        return;
+    }
+
+    message.style.color = "#138452";
+    message.textContent =
+        "Thank you, " + name +
+        "! Your enquiry has been submitted successfully (demo).";
+
+    this.reset();
+});
+
+// Automatically update copyright year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
